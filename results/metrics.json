@@ -1,0 +1,209 @@
+{
+  "assignment_only_difference_in_means": {
+    "bias_for_total_effect": {
+      "decimal": -2.1818181818181817,
+      "exact": "-24/11"
+    },
+    "mean": {
+      "decimal": 0.8181818181818182,
+      "exact": "9/11"
+    },
+    "variance": {
+      "decimal": 0.2759348535863687,
+      "exact": "43271/156816"
+    }
+  },
+  "assignments": 924,
+  "budget_sweep": [
+    {
+      "reason": "zero-probability target events: plus[0], plus[1], plus[2], plus[3], plus[4], plus[5], plus[6], plus[7], plus[8], plus[9], plus[10], plus[11]",
+      "supported": false,
+      "treated": 1
+    },
+    {
+      "reason": "zero-probability target events: plus[0], plus[1], plus[2], plus[3], plus[4], plus[5], plus[6], plus[7], plus[8], plus[9], plus[10], plus[11]",
+      "supported": false,
+      "treated": 2
+    },
+    {
+      "reason": "zero-probability target events: plus[0], plus[2], plus[4], plus[6], plus[8], plus[10]",
+      "supported": false,
+      "treated": 3
+    },
+    {
+      "assignments": 495,
+      "max_inverse_probability": {
+        "decimal": 495.0,
+        "exact": "495"
+      },
+      "oracle_variance": {
+        "decimal": 395.0774981694066,
+        "exact": "1338080077/3386880"
+      },
+      "supported": true,
+      "treated": 4,
+      "unit_independent_variance": {
+        "decimal": 420.4849330357143,
+        "exact": "753509/1792"
+      }
+    },
+    {
+      "assignments": 792,
+      "max_inverse_probability": {
+        "decimal": 99.0,
+        "exact": "99"
+      },
+      "oracle_variance": {
+        "decimal": 78.50145856953893,
+        "exact": "13293751/169344"
+      },
+      "supported": true,
+      "treated": 5,
+      "unit_independent_variance": {
+        "decimal": 94.19866071428571,
+        "exact": "42201/448"
+      }
+    },
+    {
+      "assignments": 924,
+      "max_inverse_probability": {
+        "decimal": 33.0,
+        "exact": "33"
+      },
+      "oracle_variance": {
+        "decimal": 23.93656994047619,
+        "exact": "128683/5376"
+      },
+      "supported": true,
+      "treated": 6,
+      "unit_independent_variance": {
+        "decimal": 36.776041666666664,
+        "exact": "7061/192"
+      }
+    },
+    {
+      "assignments": 792,
+      "max_inverse_probability": {
+        "decimal": 99.0,
+        "exact": "99"
+      },
+      "oracle_variance": {
+        "decimal": 12.223184760015117,
+        "exact": "2069923/169344"
+      },
+      "supported": true,
+      "treated": 7,
+      "unit_independent_variance": {
+        "decimal": 24.073660714285715,
+        "exact": "10785/448"
+      }
+    },
+    {
+      "assignments": 495,
+      "max_inverse_probability": {
+        "decimal": 495.0,
+        "exact": "495"
+      },
+      "oracle_variance": {
+        "decimal": 34.76178813539305,
+        "exact": "23546801/677376"
+      },
+      "supported": true,
+      "treated": 8,
+      "unit_independent_variance": {
+        "decimal": 46.73046875,
+        "exact": "11963/256"
+      }
+    },
+    {
+      "reason": "zero-probability target events: minus[0], minus[2], minus[4], minus[6], minus[8], minus[10]",
+      "supported": false,
+      "treated": 9
+    },
+    {
+      "reason": "zero-probability target events: minus[0], minus[1], minus[2], minus[3], minus[4], minus[5], minus[6], minus[7], minus[8], minus[9], minus[10], minus[11]",
+      "supported": false,
+      "treated": 10
+    },
+    {
+      "reason": "zero-probability target events: minus[0], minus[1], minus[2], minus[3], minus[4], minus[5], minus[6], minus[7], minus[8], minus[9], minus[10], minus[11]",
+      "supported": false,
+      "treated": 11
+    }
+  ],
+  "controlled_direct_effect": {
+    "decimal": 1.0,
+    "exact": "1"
+  },
+  "correct_mapping_ht": {
+    "assignments_without_any_target_exposure": 234,
+    "max": {
+      "decimal": 20.625,
+      "exact": "165/8"
+    },
+    "mean": {
+      "decimal": 3.0,
+      "exact": "3"
+    },
+    "min": {
+      "decimal": -6.875,
+      "exact": "-55/8"
+    },
+    "unit_independent_variance_negative_control": {
+      "decimal": 36.776041666666664,
+      "exact": "7061/192"
+    },
+    "variance": {
+      "decimal": 23.93656994047619,
+      "exact": "128683/5376"
+    },
+    "zero_joint_pairs_among_24_target_events": 138
+  },
+  "data": "Deterministic synthetic cycle with chords (0,6), (2,8), (4,10); no sampled or private data.",
+  "omitted_chords_ht": {
+    "bias_for_total_effect": {
+      "decimal": -0.4444444444444444,
+      "exact": "-4/9"
+    },
+    "mean": {
+      "decimal": 2.5555555555555554,
+      "exact": "23/9"
+    },
+    "variance": {
+      "decimal": 7.943541942239859,
+      "exact": "1153021/145152"
+    }
+  },
+  "outcome_model": "Y_i(z) = 1 + (i mod 4)/4 + z_i + 2 * treated_neighbor_fraction",
+  "probability_by_degree": {
+    "2": {
+      "decimal": 0.09090909090909091,
+      "exact": "1/11"
+    },
+    "3": {
+      "decimal": 0.030303030303030304,
+      "exact": "1/33"
+    }
+  },
+  "star_hub": {
+    "full_control_probability": {
+      "decimal": 0.0,
+      "exact": "0"
+    },
+    "full_treated_probability": {
+      "decimal": 0.0,
+      "exact": "0"
+    },
+    "population_contrast_rejected": true
+  },
+  "target_all_treated_minus_all_control": {
+    "decimal": 3.0,
+    "exact": "3"
+  },
+  "treated": 6,
+  "units": 12,
+  "validation": {
+    "main_moments_equal_exhaustive_enumeration": true,
+    "supported_budget_moments_equal_exhaustive_enumeration": true
+  }
+}

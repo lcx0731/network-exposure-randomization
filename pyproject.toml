@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "network-exposure-randomization"
+version = "0.1.0"
+description = "Exact complete-randomization probabilities and synthetic interference audits"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["matplotlib==3.11.2"]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+exposure-audit = "exposure_randomization.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
